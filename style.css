@@ -38,6 +38,9 @@ a {
   color: var(#e63946);
   text-decoration: none;
 }
+a:hover {
+        color: #id3557 ;
+}
 
 /* --------------------
         リスト
