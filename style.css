@@ -35,7 +35,7 @@ h1, h2, h3 {
 -------------------- */
 
 a {
-  color: var(--theme-color);
+  color: var(#40cefd, #8b5cf6);
   text-decoration: none;
 }
 
